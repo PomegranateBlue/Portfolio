@@ -1,14 +1,14 @@
 
 import './App.css'
+import { Canvas } from '@react-three/fiber';
 
-function App() {
 
+const App=()=>{
+  <>
+    <Canvas>
 
-  return (
-    <>
-      <p>Hello.</p>
-    </>
-  )
+    </Canvas>
+  </>
 }
 
-export default App
+export default App;
